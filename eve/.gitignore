@@ -1,0 +1,2 @@
+# oh-my-claudecode operational state can get written into the cwd; never ship it with the skill.
+.omc/

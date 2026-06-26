@@ -1,0 +1,7 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# oh-my-claudecode / agent operational state (can get written into any cwd)
+.omc/
+**/.omc/
